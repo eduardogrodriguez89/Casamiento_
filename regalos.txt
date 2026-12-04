@@ -9,4 +9,5 @@ Plancha - planchador
 Olla a presión 
 Microondas
 Multiprocesadora
-Horno eléctrico 
+Horno eléctrico
+Licuadora
